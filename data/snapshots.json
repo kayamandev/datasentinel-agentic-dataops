@@ -1,0 +1,9 @@
+{
+  "lineage": {"raw_events": [], "customer_silver": ["raw_events"], "customer_gold": ["customer_silver"], "billing": []},
+  "snapshots": [
+    {"pipeline":"raw_events","status":"failed","freshness_minutes":90,"sla_minutes":30,"required_columns":["id","amount"],"columns":["id"],"baseline_rows":1000,"row_count":200},
+    {"pipeline":"customer_silver","status":"success","freshness_minutes":75,"sla_minutes":30,"required_columns":["id"],"columns":["id"],"baseline_rows":1000,"row_count":200},
+    {"pipeline":"customer_gold","status":"success","freshness_minutes":70,"sla_minutes":30,"required_columns":["id"],"columns":["id"],"baseline_rows":1000,"row_count":200},
+    {"pipeline":"billing","status":"success","freshness_minutes":5,"sla_minutes":30,"required_columns":["id"],"columns":["id"],"baseline_rows":1000,"row_count":980}
+  ]
+}

@@ -1,0 +1,5 @@
+[
+ {"id":"RB-01","title":"Schema drift missing columns","keywords":"schema drift missing columns job failure raw events","action":"Compare the producer contract and recent schema changes with the expected schema; request owner review before replay."},
+ {"id":"RB-02","title":"Freshness SLA","keywords":"freshness SLA breached delayed schedule","action":"Inspect scheduler state and upstream service health; confirm backlog before considering replay."},
+ {"id":"RB-03","title":"Volume anomaly","keywords":"volume anomaly row count","action":"Compare input control totals against baseline and investigate missing batches."}
+]
