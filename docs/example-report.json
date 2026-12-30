@@ -1,0 +1,27 @@
+[
+  {
+    "incident_id": "4ecb93137df19d5a",
+    "root_hypothesis": "raw_events",
+    "evidence": {
+      "customer_gold": [
+        "freshness SLA breached",
+        "volume anomaly"
+      ],
+      "customer_silver": [
+        "freshness SLA breached",
+        "volume anomaly"
+      ],
+      "raw_events": [
+        "job failure",
+        "freshness SLA breached",
+        "schema drift missing columns",
+        "volume anomaly"
+      ]
+    },
+    "runbook_id": "RB-02",
+    "retrieval_score": 0.430177,
+    "proposal": "Inspect scheduler state and upstream service health; confirm backlog before considering replay.",
+    "state": "pending_review",
+    "remediation_executed": false
+  }
+]
